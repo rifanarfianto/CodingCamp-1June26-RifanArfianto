@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Greeting -->
+    <h1 id="greeting"></h1>
+
+    <button id="nameBtn">Change Name</button>
+
+    <p id="datetime"></p>
+
+    <button id="themeBtn">🌙 Dark Mode</button>
+
+    <hr>
+
+    <!-- Pomodoro Timer -->
+    <h2>Pomodoro Timer</h2>
+
+    <label for="pomodoroInput">Durasi (menit): </label>
+
+    <input
+        type="number"
+        id="pomodoroInput"
+        value="25"
+        min="1"
+    >
+
+    <h1 id="timer">25:00</h1>
+
+    <button id="startBtn">Start</button>
+
+    <button id="stopBtn">Stop</button>
+
+    <button id="resetBtn">Reset</button>
+
+    <hr>
+
+    <!-- To Do List -->
+    <h2>To-Do List</h2>
+
+    <hr>
+
+    <h2>Quick Links</h2>
+
+    <input
+    type="text"
+    id="linkName"
+    placeholder="Nama Website"
+    >
+
+    <input
+    type="url"
+    id="linkUrl"
+    placeholder="https://..."
+    >
+
+    <button id="addLinkBtn">
+    Add Link
+    </button>
+
+    <ul id="linkList"></ul>
+
+    <input
+        type="text"
+        id="taskInput"
+        placeholder="Masukkan tugas"
+    >
+
+    <button id="addTaskBtn">
+        Add Task
+    </button>
+
+    <ul id="taskList"></ul>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
